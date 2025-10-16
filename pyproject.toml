@@ -1,0 +1,10 @@
+[project]
+name = "graph-agent-adk-neo4j"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-adk>=1.16.0",
+    "neo4j>=6.0.2",
+]
